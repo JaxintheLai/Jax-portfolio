@@ -74,6 +74,42 @@
             to { transform: rotate(360deg); }
          }
       </style>
+
+      <style>
+   ul.social_icon {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+   }
+   ul.social_icon li a {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      line-height: 1 !important;
+      transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+   }
+   ul.social_icon li a:hover {
+      transform: translateY(-2px);
+   }
+   ul.social_icon li a svg {
+      display: block;
+      width: 18px !important;
+      height: 18px !important;
+   }
+   ul.social_icon li a svg path {
+      fill: currentColor !important;
+   }
+   ul.social_icon li a i {
+      font-size: 18px;
+      line-height: 1;
+   }
+</style>
    </head>
    <!-- body -->
    <body class="main-layout">
@@ -603,7 +639,7 @@
                   <div class="container">
                      <div class="row">
                         <div class="col-md-12">
-                           <p>© 2026 All Rights Reserved. Jaxinthe Lai Jia Wen</p>
+                           <p>© Jaxinthe Lai Jia Wen</p>
                         </div>
                      </div>
                   </div>
