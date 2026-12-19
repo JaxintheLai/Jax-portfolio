@@ -35,28 +35,45 @@
       <link rel="icon" href="images/logoI.png?v=2" type="image/png" sizes="32x32" />
       <!-- Loading motion & centering -->
       <style>
-         .loader_bg {
-            position: fixed;
-            inset: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #1f7a4c;
-            z-index: 9999;
-            transition: opacity 0.45s ease, visibility 0.45s ease;
+         .loader_bg,
+         #siteLoader {
+            position: fixed !important;
+            top: 0 !important;
+            right: 0 !important;
+            bottom: 0 !important;
+            left: 0 !important;
+            width: 100vw !important;
+            height: 100vh !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            background: #1f7a4c !important;
+            z-index: 99999 !important;
+            float: none !important;
+            margin: 0 !important;
+            transition: opacity 0.45s ease, visibility 0.45s ease !important;
          }
-         .loader_bg.is-hidden {
-            opacity: 0;
-            visibility: hidden;
-            pointer-events: none;
+         .loader_bg.is-hidden,
+         #siteLoader.is-hidden {
+            opacity: 0 !important;
+            visibility: hidden !important;
+            pointer-events: none !important;
          }
-         .loader {
-            width: 44px;
-            height: 44px;
-            border: 3px solid rgba(255, 255, 255, 0.25);
-            border-top-color: #ffffff;
-            border-radius: 50%;
-            animation: jaxSpin 0.85s linear infinite;
+         .loader_bg .loader,
+         #siteLoader .loader {
+            position: relative !important;
+            top: auto !important;
+            left: auto !important;
+            right: auto !important;
+            bottom: auto !important;
+            float: none !important;
+            margin: 0 auto !important;
+            width: 48px !important;
+            height: 48px !important;
+            border: 3px solid rgba(255, 255, 255, 0.25) !important;
+            border-top-color: #ffffff !important;
+            border-radius: 50% !important;
+            animation: jaxSpin 0.85s linear infinite !important;
          }
          @keyframes jaxSpin {
             to { transform: rotate(360deg); }
